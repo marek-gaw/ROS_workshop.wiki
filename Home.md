@@ -24,17 +24,24 @@ For sake of simplicity, we are using virtual machines during workshop: Ubuntu 16
 ### Preface
 
 From our point of view, the most important features, which are brought by ROS are:
+
 1. Interprocess communication
 2. Realiable logging 
 
 ### 1. Workspace
+Workspace is a sandbox for ROS applications. More or less, might be seen as "Solution" in the meaning of Visual Studio concept, where projects are embedded inside solution.
+
+[Read more...](workspace.md)
 
 ### 2. Package
-
+[Read more...](package.md)
 ### 3. Nodes
-
+[Read more...](nodes.md)
 ### 4. Topics
-
+[Read more...](topics.md)
 ### 5. Running
-
+[Read more...](running.md)
 ### 6. Debugging
+[Read more...](debugging.md)
+### 7. System tools
+[Read more...](system_tools.md)
